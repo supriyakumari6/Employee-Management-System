@@ -1,7 +1,7 @@
-# Employee-Management-System
+# Employee-Management-System:--
 A full-stack web app to manage employee records: add, view, update, and remove employees.
 
-## Features
+## Features:--
 
 - Add a new employee
 - View all employees
