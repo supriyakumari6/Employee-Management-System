@@ -20,7 +20,7 @@ A full-stack web app to manage employee records: add, view, update, and remove e
 ```
 
 
-## API Endpoint
+## API Endpoint:---
 
 | Method | Endpoint              | Description         |
 |--------|-----------------------|---------------------|
