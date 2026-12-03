@@ -10,7 +10,6 @@ A full-stack web app to manage employee records: add, view, update, and remove e
 
 ## Tech Stack:-
 
-
 | Layer     | Technology                  
 |-----------|-----------------------------|
 | Frontend  | React |
