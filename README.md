@@ -4,7 +4,7 @@ A full-stack web app to manage employee records: add, view, update, and remove e
 ## Features:--
 
 - Add(insert) a new employees
-- View all employees
+- View all employee
 - Update employee detail
 - Delete an employees
 
