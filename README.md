@@ -8,7 +8,7 @@ A full-stack web app to manage employee records: add, view, update, and remove e
 - Update employee detail
 - Delete an employees
 
-## Tech Stack:--
+## Tech Stack:---
 
 | Layer     | Technology                  
 |-----------|-----------------------------|
